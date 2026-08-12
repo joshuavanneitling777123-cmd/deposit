@@ -3,24 +3,46 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Deposit Photo</title>
+    <title>Deposit Photo Viewer</title>
     <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
         body {
             display: flex;
             justify-content: center;
             align-items: center;
             min-height: 100vh;
-            margin: 0;
             background-color: #0d1117;
+            padding: 16px;
         }
+
+        .img-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 100%;
+            max-height: 100vh;
+        }
+
         img {
-            max-width: 90%;
+            max-width: 100%;
             max-height: 90vh;
-            border-radius: 8px;
+            object-fit: contain;
+            border-radius: 12px;
+            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+            border: 1px solid #30363d;
         }
     </style>
 </head>
 <body>
-    <img src="abc.jpg" alt="Deposit Photo">
+
+    <div class="img-container">
+        <img src="abc.jpg" alt="Binance Deposit Receipt Image">
+    </div>
+
 </body>
 </html>
